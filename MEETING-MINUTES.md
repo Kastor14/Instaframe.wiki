@@ -18,7 +18,7 @@
 * Decided on SwiftUI and Firebase for back-end
 * Discussing Final details about the design
 <p>  *** SPRINT 1 ***
-<p>USER STORIES / FEATURES Login - 
+<p>USER STORIES / FEATURES Login - login page, post a picture, follow a user, comment on a picture.
 <p> Finalizing setting up our github environment 
 <p> Finalizing everything for Sprint 1
 
