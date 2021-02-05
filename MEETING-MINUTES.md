@@ -1,5 +1,13 @@
 # Welcome to Instaframe Meeting Schedule!
 ***
+###  Here are the Roles of Each Member!
+
+***
+<p> ->Design: Jean-Baptiste, Christiane, Khagik Chris, Mohsen, Ejazali, Daren
+<p> ->Login Feature: Jean-Baptiste, Khagik Chris
+<p> ->Follow user: Mohsen, Ejazali, Khagik Chris
+<p> ->Comment section: Christiane, Daren, Ejazali_
+<p> ->Post Picture: Mohsen, Daren, Christiane, Jean-Baptiste
 
 ## Meeting #1 Jan. 29, 2021
 * Getting to know each other
